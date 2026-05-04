@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bali Bliss Travel - Agen Perjalanan Terpercaya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ==================== NAVBAR ==================== -->
+    <header class="navbar">
+      <div class="navbar-container">
+        <div class="navbar-logo">
+          <i class="fas fa-globe"></i>
+          <span>Bali Bliss Travel</span>
+        </div>
+
+        <nav class="navbar-menu" id="navbarMenu">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link">Beranda</a></li>
+            <li><a href="#destinations" class="nav-link">Destinasi</a></li>
+            <li><a href="#packages" class="nav-link">Paket</a></li>
+            <li><a href="#gallery" class="nav-link">Galeri</a></li>
+          </ul>
+        </nav>
+
+        <button class="btn btn-contact">Pesan Sekarang</button>
+        <button class="menu-toggle" id="menuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <h1 class="hero-title">Temukan Paket Wisata Bali Terbaik Anda</h1>
+          <p class="hero-subtitle">
+            Beli Bliss Travel menyajikan wisata terbaik penuh dengan pengalaman
+            budaya, alam yang mempesona, dan petualangan yang tak terlupakan
+          </p>
+          <button class="btn btn-cta">Jelajahi Sekarang</button>
+        </div>
+      </section>
+
+      <!-- VIDEO INTRO SECTION -->
+      <section class="video-section">
+        <div class="container">
+          <h2 class="section-title">Bali Bliss Travel</h2>
+          <div class="video-wrapper">
+            <iframe
+              class="video-iframe"
+              src="https://www.youtube.com/embed/oWXm5n-Zi38?si=2PvEXTIg3Dvmb6Gs"
+              title="Bali Travel Video"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            >
+            </iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- PARTNER LOGOS SECTION -->
+      <section class="partners-section">
+        <div class="container">
+          <h2 class="section-title">Mitra Terpercaya Kami</h2>
+          <div class="partners-grid">
+            <div class="partner-logo">
+              <img src="./assets/Airbnb.png" alt="" />
+            </div>
+            <div class="partner-logo">
+              <img src="./assets/Traveloka.png" alt="" />
+            </div>
+            <div class="partner-logo">
+              <img src="./assets/Agoda.png" alt="" />
+            </div>
+            <div class="partner-logo">
+              <img src="./assets/Tripadvisor.png" alt="" />
+            </div>
+            <div class="partner-logo">
+              <img src="./assets/Booking.com.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRAVEL PACKAGES SECTION -->
+      <section class="packages-section" id="packages">
+        <div class="container">
+          <h2 class="section-title">Pilihan Paket Wisata</h2>
+          <div class="packages-grid">
+            <!-- Package 1 -->
+            <article class="package-card">
+              <div class="package-image">
+                <img src="./assets/explore-bali.jpg" alt="Paket Gunung" />
+                <span class="package-tag">Populer</span>
+              </div>
+              <div class="package-content">
+                <h3 class="package-title">Explore Bali</h3>
+                <ul class="package-features">
+                  <li><i class="fas fa-check"></i> Mendaki Gunung Batur</li>
+                  <li><i class="fas fa-check"></i> Sarapan di Puncak</li>
+                  <li><i class="fas fa-check"></i> Pemandu Berpengalaman</li>
+                  <li><i class="fas fa-check"></i> Asuransi Perjalanan</li>
+                </ul>
+                <div class="package-footer">
+                  <span class="package-price">Rp 850.000/orang</span>
+                  <button class="btn btn-book">Pesan Sekarang</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Package 2 -->
+            <article class="package-card">
+              <div class="package-image">
+                <img
+                  src="./assets/adventure-bali.jpg"
+                  alt="Paket Arung Jeram"
+                />
+                <span class="package-tag">Terlaris</span>
+              </div>
+              <div class="package-content">
+                <h3 class="package-title">Adventure Bali</h3>
+                <ul class="package-features">
+                  <li><i class="fas fa-check"></i> Arung Jeram Kelas II-III</li>
+                  <li><i class="fas fa-check"></i> Peralatan Lengkap</li>
+                  <li><i class="fas fa-check"></i> Instruktur Profesional</li>
+                  <li><i class="fas fa-check"></i> Makan Siang Gratis</li>
+                </ul>
+                <div class="package-footer">
+                  <span class="package-price">Rp 650.000/orang</span>
+                  <button class="btn btn-book">Pesan Sekarang</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Package 3 -->
+            <article class="package-card">
+              <div class="package-image">
+                <img src="./assets/bali-honeymoon.jpg" alt="Paket Vila Mewah" />
+                <span class="package-tag">Premium</span>
+              </div>
+              <div class="package-content">
+                <h3 class="package-title">Bali Honeymoon</h3>
+                <ul class="package-features">
+                  <li><i class="fas fa-check"></i> Vila Bintang 5</li>
+                  <li><i class="fas fa-check"></i> Kolam Renang Pribadi</li>
+                  <li><i class="fas fa-check"></i> Pemandangan Laut</li>
+                  <li><i class="fas fa-check"></i> Concierge 24/7</li>
+                </ul>
+                <div class="package-footer">
+                  <span class="package-price">Rp 2.500.000/pasangan</span>
+                  <button class="btn btn-book">Pesan Sekarang</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- DESTINATION HIGHLIGHTS SECTION -->
+      <section class="highlights-section" id="destinations">
+        <div class="container">
+          <h2 class="section-title">Beragam Destinasi Mengesankan</h2>
+          <p>
+            Dari pantai yang indah hingga pura bersejarah, eksplorasi Bali
+            dengan kami.
+          </p>
+          <!-- Destination 1: Image Left, Text Right -->
+          <article class="highlight-item">
+            <div class="highlight-image">
+              <img src="./assets/destination1.jpg" alt="Pantai Tersembunyi" />
+            </div>
+            <div class="highlight-content">
+              <h2>Explorasi Paket Teratas Kami</h2>
+              <p>
+                Temukan pantai-pantai eksotis yang jarang dikunjungi wisatawan.
+                Pasir putih lembut, air kristal bening, dan pemandangan matahari
+                terbenam yang memukau menunggu Anda.
+              </p>
+              <button class="btn highlight-features">Jelajahi Sekarang</button>
+            </div>
+          </article>
+
+          <!-- Destination 2: Text Left, Image Right -->
+          <article class="highlight-item highlight-reverse">
+            <div class="highlight-content">
+              <h2>Penawaran Paket Wisata Terbaik</h2>
+              <p>
+                Jelajahi pura-pura bersejarah yang mencerminkan kekayaan budaya
+                Bali. Setiap pura memiliki cerita unik dan arsitektur yang
+                memukau dengan detail ukiran tradisional.
+              </p>
+              <button class="btn highlight-features">Jelajahi Sekarang</button>
+            </div>
+            <div class="highlight-image">
+              <img src="./assets/destination2.jpg" alt="Pura Ikonik" />
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- GALLERY SECTION -->
+      <section class="gallery-section" id="gallery">
+        <div class="container">
+          <h2 class="section-title">Galeri Keindahan Bali</h2>
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <img src="./assets/gallery-image1.jpg" alt="Bali Landscape 1" />
+            </div>
+            <div class="gallery-item">
+              <img src="./assets/gallery-image2.jpg" alt="Bali Beach" />
+            </div>
+            <div class="gallery-item">
+              <img src="./assets/gallery-image3.jpg" alt="Bali Temple" />
+            </div>
+            <div class="gallery-item">
+              <img src="./assets/gallery-image4.jpg" alt="Bali Nature" />
+            </div>
+            <div class="gallery-item">
+              <img src="./assets/gallery-image5.jpg" alt="Bali Sunset" />
+            </div>
+            <div class="gallery-item">
+              <img src="./assets/gallery-image6.jpg" alt="Bali Sunset" />
+            </div>
+            <div class="gallery-item">
+              <img src="./assets/gallery-image7.jpg" alt="Bali Sunset" />
+            </div>
+            <div class="gallery-item">
+              <img src="./assets/gallery-image8.jpg" alt="Bali Sunset" />
+            </div>
+            <div class="gallery-item">
+              <img src="./assets/gallery-image9.jpg" alt="Bali Sunset" />
+            </div>
+            <div class="gallery-item">
+              <img src="./assets/gallery-image10.jpg" alt="Bali Sunset" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY CHOOSE US SECTION -->
+      <section class="why-choose-us">
+        <div class="container">
+          <h2 class="section-title">Mengapa Memilih Kami?</h2>
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-user-tie"></i>
+              </div>
+              <h3>Pemandu Profesional</h3>
+              <p>
+                Tim pemandu wisata berpengalaman yang berpengetahuan luas
+                tentang Bali
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-tag"></i>
+              </div>
+              <h3>Harga Terbaik</h3>
+              <p>
+                Paket wisata dengan harga kompetitif tanpa mengurangi kualitas
+                layanan
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <h3>Asuransi Lengkap</h3>
+              <p>
+                Perlindungan asuransi perjalanan untuk ketenangan pikiran Anda
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-headset"></i>
+              </div>
+              <h3>Dukungan 24/7</h3>
+              <p>
+                Layanan pelanggan tersedia sepanjang waktu untuk membantu Anda
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-star"></i>
+              </div>
+              <h3>Paket Fleksibel</h3>
+              <p>
+                Kemudahan dalam menyesuaikan paket sesuai kebutuhan dan budget
+                Anda
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-award"></i>
+              </div>
+              <h3>Penghargaan Terverifikasi</h3>
+              <p>
+                Telah memenangkan berbagai penghargaan sebagai agen perjalanan
+                terbaik
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS SECTION -->
+      <section class="testimonials-section">
+        <div class="container">
+          <h2 class="section-title">Testimoni Pelanggan</h2>
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <div class="testimonial-image">
+                <img src="./assets/customer1.jpg" alt="Pelanggan 1" />
+              </div>
+              <div class="testimonial-content">
+                <div class="testimonial-rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                  "Pengalaman terbaik! Pemandu kami sangat ramah dan
+                  berpengetahuan. Setiap momen di Bali benar-benar tak
+                  terlupakan."
+                </p>
+                <h4>Siti Nurhaliza</h4>
+                <span>Jakarta, Indonesia</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-image">
+                <img src="./assets/customer2.jpg" alt="Pelanggan 2" />
+              </div>
+              <div class="testimonial-content">
+                <div class="testimonial-rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                  "Layanan pelanggan mereka luar biasa responsif. Paket yang
+                  kami pesan sesuai dengan harapan dan bahkan lebih baik!"
+                </p>
+                <h4>Budi Santoso</h4>
+                <span>Surabaya, Indonesia</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-image">
+                <img src="./assets/customer3.jpg" alt="Pelanggan 3" />
+              </div>
+              <div class="testimonial-content">
+                <div class="testimonial-rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                  "Harga sangat terjangkau untuk paket premium. Kami akan
+                  merekomendasikan Bali Bliss Travel kepada teman dan keluarga."
+                </p>
+                <h4>Rani Wijaya</h4>
+                <span>Bandung, Indonesia</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ SECTION -->
+      <section class="faq-section">
+        <div class="container">
+          <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+          <div class="faq-container">
+            <article class="faq-item">
+              <button class="faq-question" data-faq="1">
+                <span>Berapa lama paket wisata biasanya berlangsung?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer" id="faq-1">
+                <p>
+                  Paket wisata kami tersedia dalam berbagai durasi mulai dari 3
+                  hari, 5 hari, hingga 10 hari sesuai kebutuhan Anda. Anda juga
+                  dapat menyesuaikan durasi sesuai preferensi.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-question" data-faq="2">
+                <span>Apakah sudah termasuk penerbangan dalam paket?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer" id="faq-2">
+                <p>
+                  Paket standar kami tidak termasuk penerbangan, namun kami
+                  dapat membantu Anda mengatur tiket pesawat dengan harga
+                  spesial. Ada juga paket all-inclusive yang sudah termasuk
+                  penerbangan.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-question" data-faq="3">
+                <span>Apa ada diskon untuk rombongan atau grup besar?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer" id="faq-3">
+                <p>
+                  Tentu! Kami menawarkan diskon khusus untuk grup yang terdiri
+                  dari 10 orang atau lebih. Hubungi tim kami untuk mendapatkan
+                  penawaran khusus.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-question" data-faq="4">
+                <span
+                  >Bagaimana cara pembayaran dan apa syarat pembatalan?</span
+                >
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer" id="faq-4">
+                <p>
+                  Pembayaran dapat dilakukan melalui transfer bank, kartu
+                  kredit, atau cicilan tanpa bunga. Pembatalan gratis hingga 14
+                  hari sebelum keberangkatan, dengan pengembalian dana penuh.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-question" data-faq="5">
+                <span>Apakah asuransi perjalanan sudah termasuk?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer" id="faq-5">
+                <p>
+                  Ya, semua paket kami sudah termasuk asuransi perjalanan dasar.
+                  Untuk perlindungan yang lebih komprehensif, Anda dapat
+                  mengupgrade asuransi dengan biaya tambahan.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-question" data-faq="6">
+                <span>Bagaimana dengan visa dan dokumen perjalanan?</span>
+                <i class="fas fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer" id="faq-6">
+                <p>
+                  Tim kami siap membantu Anda dengan proses visa dan memastikan
+                  semua dokumen perjalanan lengkap. Konsultasi gratis tersedia
+                  untuk semua klien.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER CTA SECTION -->
+      <section class="footer-cta">
+        <div class="container">
+          <h2>Siap Memulai Petualangan Anda?</h2>
+          <p>
+            Jangan tunda lagi! Pesan paket wisata favorit Anda hari ini dan
+            dapatkan diskon khusus hingga 20%
+          </p>
+          <button class="btn btn-footer-cta">Mulai Sekarang</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Column 1: About -->
+          <div class="footer-column">
+            <h3>Tentang Kami</h3>
+            <p>
+              Bali Bliss Travel adalah agen perjalanan terpercaya dengan
+              pengalaman lebih dari 10 tahun melayani ribuan pelanggan puas di
+              seluruh Indonesia.
+            </p>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="Twitter"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" aria-label="YouTube"
+                ><i class="fab fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Column 2: Navigation -->
+          <div class="footer-column">
+            <h3>Menu</h3>
+            <ul class="footer-links">
+              <li><a href="#home">Beranda</a></li>
+              <li><a href="#destinations">Destinasi</a></li>
+              <li><a href="#packages">Paket Wisata</a></li>
+              <li><a href="#gallery">Galeri</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Contact -->
+          <div class="footer-column">
+            <h3>Hubungi Kami</h3>
+            <ul class="footer-links">
+              <li><i class="fas fa-phone"></i> +62 361 234 5678</li>
+              <li><i class="fas fa-envelope"></i> info@baliblisstravel.com</li>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> Jl. Sunset Road, Seminyak,
+                Bali
+              </li>
+              <li><i class="fas fa-clock"></i> Buka 08:00 - 20:00 WITA</li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Popular Destinations -->
+          <div class="footer-column">
+            <h3>Destinasi Populer</h3>
+            <ul class="footer-links">
+              <li><a href="#">Ubud</a></li>
+              <li><a href="#">Seminyak</a></li>
+              <li><a href="#">Sanur</a></li>
+              <li><a href="#">Kuta</a></li>
+              <li><a href="#">Uluwatu</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 5: Legal -->
+          <div class="footer-column">
+            <h3>Informasi</h3>
+            <ul class="footer-links">
+              <li><a href="#">Kebijakan Privasi</a></li>
+              <li><a href="#">Syarat & Ketentuan</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Karir</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 Bali Bliss Travel. Semua hak dilindungi. | Dibuat dengan
+            <i class="fas fa-heart"></i> untuk petualangan Anda
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
