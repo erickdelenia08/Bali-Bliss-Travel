@@ -313,7 +313,7 @@ img {
 .partners-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 2rem;
+  gap: 1rem;
   align-items: center;
 }
 
@@ -1054,8 +1054,11 @@ img {
   }
 
   .partners-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
+    padding: 0 1rem;
+    justify-items: center;
+    align-items: center;
   }
 
   .partner-logo {
